@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+*.py[cod]
+image_embeddings.pt
+image_embeddings.pt.*.tmp
+sample_data/images/Flicker8k_Dataset/
+sample_data/images/Flickr8k_text/
+sample_data/images/flickr8k.csv
